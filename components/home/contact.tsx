@@ -21,13 +21,13 @@ export default function Contact() {
                 the form and we will get back to you within 24 hours.
               </p>
             </div>
-            <div className="mt-4">
+            <div className="mt-4 px-2">
               <Image
                 src="/images/map.png"
                 alt="map"
                 width={1300}
                 height={300}
-                className="w-full h-120 "
+                className="w-full h-auto "
               />
               <div className="bg-gray-600 p-4 space-y-3">
                 <div className="flex items-center justify-between text-white">
@@ -47,7 +47,7 @@ export default function Contact() {
                     </div>
                   </div>
                 </div>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <input
                     type="text"
                     className="bg-gray-500 border-0 outline-0 rounded placeholder:px-3 h-8 w-full "
@@ -77,7 +77,7 @@ export default function Contact() {
                     placeholder="Mobile"
                   />
                   <div>
-                    <button className="text-white px-5 py-2 text-md font-bold bg-blue-500">
+                    <button className="text-white px-5 py-2 text-xs rounded md:text-md font-bold bg-blue-500">
                       Submit Now
                     </button>
                   </div>

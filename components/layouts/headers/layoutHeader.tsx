@@ -5,9 +5,10 @@ import LayoutHubHeader from "./layout-subHeader";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 export default function LayoutHeader() {
+  const router = useRouter()
 
   const navMenu = [
     {
@@ -36,14 +37,14 @@ export default function LayoutHeader() {
       <LayoutHubHeader />
       <div className="flex justify-center  border-b border-gray-300 border-t">
         <div className="w-full max-w-7xl">
-          <div className="flex justify-between items-center px-4">
-            <div className="">
+          <div className="flex justify-between items-center px-4 py-2 sm:py-0">
+            <div className="" onClick={() => router.push("/")}>
               <Image
-                src="/images/logo.png"
+                src="/images/logo.svg"
                 alt=""
                 width={300}
                 height={300}
-                className="w-40 h-20 object-cover"
+                className="md:w-60 md:h-20 w-40 object-contain"
               />
             </div>
             <div>

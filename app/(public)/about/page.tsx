@@ -5,8 +5,8 @@ export default function Aboutpage() {
   return (
     <div className="py-12 flex justify-center">
       <div className="max-w-7xl w-full">
-        <div className="grid grid-cols-3 gap-3">
-          <div className="col-span-2 space-y-3">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div className="md:col-span-2 space-y-3 px-2">
             <h1 className="text-2xl uppercase">ABOUT US</h1>
             <div>
               <p className="text-sm">
@@ -33,7 +33,7 @@ export default function Aboutpage() {
                 believers of karma, we deliver what we promises.
               </p>
             </div>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid md:grid-cols-2 col-span-1 gap-3">
               <div className="space-y-2">
                 <div className=" flex">
                     <h4 className="text-md bg-[#16ace7] text-white px-2">Mission</h4>
@@ -66,7 +66,7 @@ export default function Aboutpage() {
                 <p className="text-sm">Extremely cost efficient site maintenance and upgrade support</p>
             </div>
           </div>
-          <div>
+          <div className="hidden md:block">
             <Image
               src="/images/about-us.jpg"
               alt=""

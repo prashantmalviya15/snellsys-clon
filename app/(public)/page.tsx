@@ -1,4 +1,4 @@
-import Image from "next/image";
+// import Image from "next/image";
 import Homepage from "./home/page";
 // import Homepage from "./(public)/home/page";
 

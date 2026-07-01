@@ -34,15 +34,15 @@ export default function LayoutFooter() {
     },
     {
       label: "Privacy Policy",
-      link: "/",
+      link: "/privacy-policy",
     },
     {
       label: "Terms of Services",
-      link: "/",
+      link: "/term-conditions",
     },
     {
       label: "Refund",
-      link: "/",
+      link: "/refund",
     },
   ];
   const last = navMenu.length - 1;
@@ -51,11 +51,11 @@ export default function LayoutFooter() {
       <div className=" flex items-center flex-col gap-3">
         <div className="">
           <Image
-            src="/images/logo.png"
+            src="/images/logo.svg"
             alt=""
             width={300}
             height={300}
-            className="w-20 h-10 object-cover"
+            className="w-30 h-10 object-contain"
           />
         </div>
         <div className="flex flex-wrap ">
@@ -70,24 +70,35 @@ export default function LayoutFooter() {
           ))}
         </div>
         <div className="flex items-center gap-5 pb-2">
-          <div className="bg-gray-300  p-2 rounded-full ">
-            <FaFacebookF size={15} />
-          </div>
-          <div className="bg-gray-300  p-2 rounded-full ">
-            <FaTwitter size={15} />
+           <Link href="https://www.facebook.com/snellsys" target="_blank" className="bg-gray-300  p-2 rounded-full ">
+              <FaFacebookF className="text-gray-700  font-normal text-sm" />
+            </Link>
+             <Link href="https://twitter.com/snellsys" target="_blank"  className="bg-gray-300  p-2 rounded-full ">
+              <FaTwitter className="text-gray-700  font-normal text-sm" />
+            </Link>
+            <Link href="https://plus.google.com/+Snellsys" target="_blank"  className="bg-gray-300  p-2 rounded-full ">
+              <FaGooglePlusG className="text-gray-700  font-normal text-sm" />
+            </Link>
+            <Link href="https://www.linkedin.com/company/snellsys" target="_blank" className="bg-gray-300  p-2 rounded-full ">
+              <FaLinkedinIn className="text-gray-700  font-normal text-sm" />
+            </Link>
+         
+          {/* <div className="bg-gray-300  p-2 rounded-full ">
+          
           </div>
           <div className="bg-gray-300  p-2 rounded-full ">
             <FaGooglePlusG size={15} />
           </div>
           <div className="bg-gray-300  p-2 rounded-full ">
             <FaLinkedinIn size={15} />
-          </div>
+          </div> */}
         </div>
         
       </div>
        <div className="bg-gray-800 py-2 ">
+
         <div className="text-center">
-            <h4 className="text-sm text-white">2015-2023 SNELLSYS <span className="text-sm">All Right Reserved.snellsys.com</span></h4>
+            <h4 className="text-xs sm:text-sm text-white">2015-2023 SNELLSYS <span className="text-sm">All Right Reserved.snellsys.com</span></h4>
         </div>
       </div>
      
